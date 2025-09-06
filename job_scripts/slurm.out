@@ -1,0 +1,13 @@
+no change     /opt/apps/rhel9/Anaconda3-2024.02/condabin/conda
+no change     /opt/apps/rhel9/Anaconda3-2024.02/bin/conda
+no change     /opt/apps/rhel9/Anaconda3-2024.02/bin/conda-env
+no change     /opt/apps/rhel9/Anaconda3-2024.02/bin/activate
+no change     /opt/apps/rhel9/Anaconda3-2024.02/bin/deactivate
+no change     /opt/apps/rhel9/Anaconda3-2024.02/etc/profile.d/conda.sh
+no change     /opt/apps/rhel9/Anaconda3-2024.02/etc/fish/conf.d/conda.fish
+no change     /opt/apps/rhel9/Anaconda3-2024.02/shell/condabin/Conda.psm1
+no change     /opt/apps/rhel9/Anaconda3-2024.02/shell/condabin/conda-hook.ps1
+no change     /opt/apps/rhel9/Anaconda3-2024.02/lib/python3.11/site-packages/xontrib/conda.xsh
+no change     /opt/apps/rhel9/Anaconda3-2024.02/etc/profile.d/conda.csh
+no change     /hpc/home/gz78/.bashrc
+No action taken.

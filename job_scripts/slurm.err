@@ -1,0 +1,7 @@
+
+CondaError: Run 'conda init' before 'conda activate'
+
+Traceback (most recent call last):
+  File "/hpc/group/dataplus/2025-Forest/segmentation.py", line 11, in <module>
+    import torch
+ModuleNotFoundError: No module named 'torch'
